@@ -91,7 +91,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=5863d90f"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=095e0859"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=5863d90f" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=68460b09"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=30a497e9"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=68460b09" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
@@ -103,16 +103,16 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=041773c2"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-light.svg?v=b3983210"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=041773c2" width="100%" alt="Snake eating my contribution graph"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=5e7b5d95"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-light.svg?v=631bff96"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=5e7b5d95" width="100%" alt="Snake eating my contribution graph"></picture>
 
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>12h ago</sub>  
-⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>5d ago</sub>  
+⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>6d ago</sub>  
 🔀 Opened [PR #27](https://github.com/borhanrahimi/linkwell/pull/27) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>1w ago</sub>  
-⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>2w ago</sub>  
-🔀 Opened [PR #25](https://github.com/borhanrahimi/linkwell/pull/25) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>2w ago</sub>
+⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>3w ago</sub>  
+🔀 Opened [PR #25](https://github.com/borhanrahimi/linkwell/pull/25) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>3w ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
