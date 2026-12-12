@@ -91,7 +91,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=493ab4e1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=4e7e9939"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=493ab4e1" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=14c366ee"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=5d23c805"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=14c366ee" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
@@ -103,16 +103,16 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=b7e9fd70"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-light.svg?v=88a922ae"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=b7e9fd70" width="100%" alt="Snake eating my contribution graph"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=235128be"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-light.svg?v=25503eaf"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=235128be" width="100%" alt="Snake eating my contribution graph"></picture>
 
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>15h ago</sub>  
-🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>15h ago</sub>  
-🔀 Opened [PR #19](https://github.com/borhanrahimi/borhan-portfolio/pull/19) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>15h ago</sub>  
-🔀 Opened [PR #17](https://github.com/borhanrahimi/borhan-portfolio/pull/17) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>16h ago</sub>  
-🔀 Opened [PR #3](https://github.com/borhanrahimi/borhan-portfolio/pull/3) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>16h ago</sub>
+⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+🔀 Opened [PR #19](https://github.com/borhanrahimi/borhan-portfolio/pull/19) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+🔀 Opened [PR #17](https://github.com/borhanrahimi/borhan-portfolio/pull/17) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+🔀 Opened [PR #3](https://github.com/borhanrahimi/borhan-portfolio/pull/3) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
