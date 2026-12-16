@@ -26,6 +26,12 @@ DEFAULT_FEATURED = ["linkwell", "file_organizer", "borhan-portfolio"]
 # Keep these projects featured even without the topic.
 ALWAYS_FEATURED = ["NetGuard"]
 
+CURRENTLY_BUILDING = "NetGuard"
+CURRENTLY_BUILDING_DESCRIPTION = (
+    "Discover devices, detect network changes, and flag risky services "
+    "through a Python CLI and React dashboard."
+)
+
 MAX_RECENT_PROJECTS = 3
 
 MAX_ACTIVITY_ITEMS = 5
@@ -397,10 +403,13 @@ def first_sentence(text):
     return sentence if sentence.endswith(".") else sentence + "."
 
 
-if recent_repositories:
-    repo_name = recent_repositories[0]
+if CURRENTLY_BUILDING or recent_repositories:
+    repo_name = CURRENTLY_BUILDING or recent_repositories[0]
     repo_url = f"https://github.com/{USERNAME}/{repo_name}"
-    description = repos_by_name.get(repo_name, {}).get("description")
+    description = (
+        CURRENTLY_BUILDING_DESCRIPTION if CURRENTLY_BUILDING
+        else repos_by_name.get(repo_name, {}).get("description")
+    )
 
     currently_block = f"**Currently building:** [{display_name(repo_name)}]({repo_url})"
     if description:

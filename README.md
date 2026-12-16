@@ -13,12 +13,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/about-dark.svg?v=41c505b8"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/about-light.svg?v=8ec3d942"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/about-dark.svg?v=41c505b8" width="100%" alt="About Me"></picture>
 
 - Recent **CS grad** who loves building apps and working on projects
-- Interned at **Costco IT**, working in a large enterprise engineering environment
+- Interned at **Costco IT**, where I co-built the **Deli Menu Bot**, used by **300+ active employees**, and built **Dynatrace dashboards and DQL queries** for troubleshooting
 - I build across the stack: web apps, desktop tools, and mobile
 - Always building something new, learning a new tool, or improving one of my projects
 
 <!--CURRENTLY_BUILDING:start-->
-**Currently building:** [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · My personal developer portfolio — built with TypeScript to showcase projects, experience, and how to get in touch.
+**Currently building:** [NetGuard](https://github.com/borhanrahimi/NetGuard) · Discover devices, detect network changes, and flag risky services through a Python CLI and React dashboard.
 <!--CURRENTLY_BUILDING:end-->
 
 <br>
@@ -100,14 +100,11 @@
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=ddbc8bad"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-light.svg?v=e87d4ba4"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=ddbc8bad" height="165" alt="GitHub Stats"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=borhanrahimi&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=borhanrahimi&hide_border=true&background=F6F8FA&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&sideNums=1F2328&sideLabels=59636E&dates=59636E"><img src="https://streak-stats.demolab.com?user=borhanrahimi&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" height="165" alt="GitHub Streak"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=ab9a987c"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-light.svg?v=4357e48f"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=ab9a987c" height="165" alt="Top Languages"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/rhythm-dark.svg?v=14fd5e44"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/rhythm-light.svg?v=a8cf61c6"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/rhythm-dark.svg?v=14fd5e44" height="165" alt="Weekly Rhythm"></picture>
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=f137be6b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-light.svg?v=ce8361f7"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/snake-dark.svg?v=f137be6b" width="100%" alt="Snake eating my contribution graph"></picture>
 
 **Latest on GitHub**
 
@@ -125,37 +122,13 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/steve-jobs-dark.svg?v=9bb46cb2"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/steve-jobs-light.svg?v=00c0c884"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/steve-jobs-dark.svg?v=9bb46cb2" width="110" alt="Steve Jobs caricature"></picture>
-      <br><br>
-      <i>"Stay hungry. Stay foolish."</i>
-      <br><br>
-      <b>Steve Jobs</b>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/messi-dark.svg?v=9880927b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/messi-light.svg?v=6351e2b7"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/messi-dark.svg?v=9880927b" width="110" alt="Lionel Messi caricature"></picture>
-      <br><br>
-      <i>"I start early and I stay late, day after day, year after year. It took me 17 years and 114 days to become an overnight success."</i>
-      <br><br>
-      <b>Lionel Messi</b>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-dark.svg?v=712d5b53"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-light.svg?v=d37bf1fd"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-dark.svg?v=712d5b53" width="110" alt="Ted Lasso caricature"></picture>
-      <br><br>
-      <i>"I believe in believe."</i>
-      <br><br>
-      <b>Ted Lasso</b>
-    </td>
-  </tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-dark.svg?v=712d5b53"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-light.svg?v=d37bf1fd"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/avatars/ted-lasso-dark.svg?v=712d5b53" width="110" alt="Ted Lasso caricature"></picture>
+<br><br>
+<i>"I believe in believe."</i>
+<br><br>
+<b>Ted Lasso</b>
 
 <br>
-
-<img src="https://img.shields.io/badge/BELIEVE-FFDE00?style=for-the-badge&labelColor=FFDE00&color=FFDE00" alt="Believe" height="40"/>
-
-<br><br>
 
 **Keep building · Keep learning · Keep going**
 
