@@ -61,18 +61,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/borhanrahimi/linkwell"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-dark.svg?v=c6f11fc0"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-light.svg?v=bb9d1b04"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-dark.svg?v=c6f11fc0" width="100%" alt="Linkwell project card"></picture></a>
+      <a href="https://github.com/borhanrahimi/linkwell"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-dark.svg?v=bb9d72f6"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-light.svg?v=6e596333"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/linkwell-dark.svg?v=bb9d72f6" width="100%" alt="Linkwell project card"></picture></a>
       <p align="center"><a href="https://linkwell-dypu.vercel.app/">Live demo</a> · <a href="https://github.com/borhanrahimi/linkwell">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/borhanrahimi/file_organizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-dark.svg?v=9941aa91"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-light.svg?v=a0b21503"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-dark.svg?v=9941aa91" width="100%" alt="File Organizer project card"></picture></a>
+      <a href="https://github.com/borhanrahimi/file_organizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-dark.svg?v=0f8b2cc1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-light.svg?v=80dc1a8b"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/file_organizer-dark.svg?v=0f8b2cc1" width="100%" alt="File Organizer project card"></picture></a>
       <p align="center"><a href="https://github.com/borhanrahimi/file_organizer">Code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/borhanrahimi/borhan-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-dark.svg?v=fb06fa42"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-light.svg?v=598b87df"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-dark.svg?v=fb06fa42" width="100%" alt="Borhan Portfolio project card"></picture></a>
+      <a href="https://github.com/borhanrahimi/borhan-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-dark.svg?v=63cba1c4"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-light.svg?v=c60df243"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/borhan-portfolio-dark.svg?v=63cba1c4" width="100%" alt="Borhan Portfolio project card"></picture></a>
       <p align="center"><a href="https://Borhanrahimi.com">Live demo</a> · <a href="https://github.com/borhanrahimi/borhan-portfolio">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/borhanrahimi/NetGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=219ba99a"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-light.svg?v=a1c580bb"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=219ba99a" width="100%" alt="NetGuard project card"></picture></a>
+      <p align="center"><a href="https://github.com/borhanrahimi/NetGuard">Code</a></p>
     </td>
   </tr>
 </table>

@@ -23,6 +23,9 @@ FEATURED_TOPIC = "featured"
 # Shown when no repo has the featured topic yet
 DEFAULT_FEATURED = ["linkwell", "file_organizer", "borhan-portfolio"]
 
+# Keep these projects featured even without the topic.
+ALWAYS_FEATURED = ["NetGuard"]
+
 MAX_RECENT_PROJECTS = 3
 
 MAX_ACTIVITY_ITEMS = 5
@@ -209,6 +212,10 @@ featured_repos = [repo for repo in own_repos if FEATURED_TOPIC in repo.get("topi
 if not featured_repos:
     print(f"No repos tagged '{FEATURED_TOPIC}', showing the default projects.")
     featured_repos = [repos_by_name[name] for name in DEFAULT_FEATURED if name in repos_by_name]
+
+for name in ALWAYS_FEATURED:
+    if name in repos_by_name and repos_by_name[name] not in featured_repos:
+        featured_repos.append(repos_by_name[name])
 
 # Start fresh so cards for repos that are no longer featured get removed
 shutil.rmtree(f"{ASSETS_DIR}/projects", ignore_errors=True)

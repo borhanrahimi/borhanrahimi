@@ -459,6 +459,21 @@ def section_title(number, title, theme):
 """
 
 
+def project_icon(name):
+    icons = {
+        "netguard": '<path d="M12 3 20 6v6c0 5-8 9-8 9S4 17 4 12V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+        "linkwell": '<path d="m10 13 4-4"/><path d="M8 16H7a5 5 0 0 1 0-10h4M16 6h1a5 5 0 0 1 0 10h-4"/>',
+        "file organizer": '<path d="M3 7V5a1 1 0 0 1 1-1h5l2 3h9a1 1 0 0 1 1 1v11H3Z"/><path d="M7 11h10M7 15h6"/>',
+        "borhan portfolio": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18m-12 4-3 2 3 2m6-4 3 2-3 2"/>',
+    }
+    paths = icons.get(name.lower(), '<path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/>')
+    return (
+        '<g transform="translate(35 31)" fill="none" stroke="#FFFFFF" '
+        'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+        f'{paths}</g>'
+    )
+
+
 def project_card(name, description, tags, is_live, theme):
     t = THEMES[theme]
 
@@ -492,7 +507,7 @@ def project_card(name, description, tags, is_live, theme):
   </defs>
   <rect x="0.5" y="0.5" width="439" height="239" rx="16" fill="{t["surface"]}" stroke="{t["border"]}"/>
   <rect x="28" y="24" width="38" height="38" rx="10" fill="url(#mark)"/>
-  <text x="47" y="50" text-anchor="middle" font-family="{SANS}" font-size="19" font-weight="700" fill="#FFFFFF">{escape(name[:1])}</text>
+  {project_icon(name)}
   <text x="80" y="50" font-family="{SANS}" font-size="21" font-weight="700" fill="{t["text"]}">{escape(name)}</text>
 {live_badge}
 {description_lines}

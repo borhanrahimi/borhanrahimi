@@ -4,7 +4,7 @@
   </defs>
   <rect x="0.5" y="0.5" width="439" height="239" rx="16" fill="#F6F8FA" stroke="#D0D7DE"/>
   <rect x="28" y="24" width="38" height="38" rx="10" fill="url(#mark)"/>
-  <text x="47" y="50" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">F</text>
+  <g transform="translate(35 31)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a1 1 0 0 1 1-1h5l2 3h9a1 1 0 0 1 1 1v11H3Z"/><path d="M7 11h10M7 15h6"/></g>
   <text x="80" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1F2328">File Organizer</text>
 
   <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636E">Automatically organizes and renames files as they're</text>
