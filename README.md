@@ -75,7 +75,7 @@
       <p align="center"><a href="https://Borhanrahimi.com">Live demo</a> · <a href="https://github.com/borhanrahimi/borhan-portfolio">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/borhanrahimi/NetGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=52c72bae"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-light.svg?v=82eeb985"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=52c72bae" width="100%" alt="NetGuard project card"></picture></a>
+      <a href="https://github.com/borhanrahimi/NetGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=4229a92b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-light.svg?v=7bd0ac60"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/projects/NetGuard-dark.svg?v=4229a92b" width="100%" alt="NetGuard project card"></picture></a>
       <p align="center"><a href="https://github.com/borhanrahimi/NetGuard">Code</a></p>
     </td>
   </tr>
@@ -95,13 +95,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=7ccfc6ea"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=24cd8eca"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=7ccfc6ea" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=0181911d"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=4fcb1864"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=0181911d" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=ddbc8bad"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-light.svg?v=e87d4ba4"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=ddbc8bad" height="165" alt="GitHub Stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=d131a3f2"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-light.svg?v=a762debe"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=d131a3f2" height="165" alt="GitHub Stats"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=ab9a987c"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-light.svg?v=4357e48f"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=ab9a987c" height="165" alt="Top Languages"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=fe25c741"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-light.svg?v=1bcd570d"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=fe25c741" height="165" alt="Top Languages"></picture>
 
 </div>
 
@@ -109,11 +109,11 @@
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-🔀 Opened [PR #33](https://github.com/borhanrahimi/linkwell/pull/33) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>6h ago</sub>  
-⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>4d ago</sub>  
-🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>4d ago</sub>  
-🔀 Opened [PR #19](https://github.com/borhanrahimi/borhan-portfolio/pull/19) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>4d ago</sub>  
-🔀 Opened [PR #17](https://github.com/borhanrahimi/borhan-portfolio/pull/17) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>4d ago</sub>
+🔀 Opened [PR #33](https://github.com/borhanrahimi/linkwell/pull/33) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>21h ago</sub>  
+⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
+🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
+🔀 Opened [PR #19](https://github.com/borhanrahimi/borhan-portfolio/pull/19) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
+🔀 Opened [PR #17](https://github.com/borhanrahimi/borhan-portfolio/pull/17) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
