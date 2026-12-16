@@ -26,6 +26,13 @@ DEFAULT_FEATURED = ["linkwell", "file_organizer", "borhan-portfolio"]
 # Keep these projects featured even without the topic.
 ALWAYS_FEATURED = ["NetGuard"]
 
+PROJECT_DESCRIPTIONS = {
+    "linkwell": "Keep saved links organized and easy to find with a bookmark manager built with Next.js and TypeScript.",
+    "file_organizer": "Keep your Downloads folder tidy by automatically sorting and renaming incoming files with Python.",
+    "borhan-portfolio": "Explore my projects, experience, and skills in one place through an interactive TypeScript portfolio.",
+    "NetGuard": "See what is on your network, spot changes, and flag risky services with a Python CLI and React dashboard.",
+}
+
 CURRENTLY_BUILDING = "NetGuard"
 CURRENTLY_BUILDING_DESCRIPTION = (
     "Discover devices, detect network changes, and flag risky services "
@@ -231,7 +238,7 @@ for repo in featured_repos:
         f"{ASSETS_DIR}/projects/{repo['name']}",
         lambda theme: readme_svgs.project_card(
             display_name(repo["name"]),
-            repo.get("description") or "",
+            PROJECT_DESCRIPTIONS.get(repo["name"], repo.get("description") or ""),
             card_tags(repo),
             bool(repo.get("homepage")),
             theme,
