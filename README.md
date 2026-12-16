@@ -130,6 +130,10 @@
 
 <br>
 
+<img src="https://img.shields.io/badge/BELIEVE-FFDE00?style=for-the-badge&labelColor=FFDE00&color=FFDE00" alt="Believe" height="40"/>
+
+<br><br>
+
 **Keep building · Keep learning · Keep going**
 
 </div>
