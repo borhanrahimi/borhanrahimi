@@ -87,15 +87,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-light.svg?v=342d0dfd"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd" width="100%" alt="Recently Worked On"></picture>
 
 <!--RECENT_PROJECTS:start-->
-**[Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio)** · TypeScript  
-**[Linkwell](https://github.com/borhanrahimi/linkwell)** · TypeScript
+**[Linkwell](https://github.com/borhanrahimi/linkwell)** · TypeScript  
+**[Giftlist](https://github.com/borhanrahimi/giftlist)** · JavaScript  
+**[Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio)** · TypeScript
 <!--RECENT_PROJECTS:end-->
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=0181911d"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=4fcb1864"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=0181911d" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=857ee5e8"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=5d4ff147"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=857ee5e8" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
@@ -109,11 +110,11 @@
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-🔀 Opened [PR #33](https://github.com/borhanrahimi/linkwell/pull/33) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>21h ago</sub>  
-⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
-🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
-🔀 Opened [PR #19](https://github.com/borhanrahimi/borhan-portfolio/pull/19) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>  
-🔀 Opened [PR #17](https://github.com/borhanrahimi/borhan-portfolio/pull/17) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>5d ago</sub>
+⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>1d ago</sub>  
+⬆️ Pushed to [Giftlist](https://github.com/borhanrahimi/giftlist) · <sub>1d ago</sub>  
+🔀 Opened [PR #33](https://github.com/borhanrahimi/linkwell/pull/33) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>1d ago</sub>  
+⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>6d ago</sub>  
+🔀 Opened [PR #20](https://github.com/borhanrahimi/borhan-portfolio/pull/20) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>6d ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
