@@ -87,8 +87,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-light.svg?v=342d0dfd"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd" width="100%" alt="Recently Worked On"></picture>
 
 <!--RECENT_PROJECTS:start-->
-**[Costco Game](https://github.com/borhanrahimi/Costco_Game)** · JavaScript  
 **[NetGuard](https://github.com/borhanrahimi/NetGuard)** · Python  
+**[Costco Game](https://github.com/borhanrahimi/Costco_Game)** · JavaScript  
 **[Linkwell](https://github.com/borhanrahimi/linkwell)** · TypeScript
 <!--RECENT_PROJECTS:end-->
 
@@ -96,7 +96,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=52a14df0"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=b6c44242"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=52a14df0" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=e155c27d"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=a1340112"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=e155c27d" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
@@ -110,11 +110,11 @@
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
+⬆️ Pushed to [NetGuard](https://github.com/borhanrahimi/NetGuard) · <sub>2d ago</sub>  
 ⬆️ Pushed to [Costco Game](https://github.com/borhanrahimi/Costco_Game) · <sub>1d ago</sub>  
-⬆️ Pushed to [NetGuard](https://github.com/borhanrahimi/NetGuard) · <sub>1d ago</sub>  
-⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>4d ago</sub>  
-⬆️ Pushed to [Giftlist](https://github.com/borhanrahimi/giftlist) · <sub>4d ago</sub>  
-🔀 Opened [PR #33](https://github.com/borhanrahimi/linkwell/pull/33) in [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>4d ago</sub>
+⬆️ Pushed to [NetGuard](https://github.com/borhanrahimi/NetGuard) · <sub>2d ago</sub>  
+⬆️ Pushed to [Linkwell](https://github.com/borhanrahimi/linkwell) · <sub>5d ago</sub>  
+⬆️ Pushed to [Giftlist](https://github.com/borhanrahimi/giftlist) · <sub>5d ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
