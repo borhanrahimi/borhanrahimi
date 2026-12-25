@@ -87,22 +87,22 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-light.svg?v=342d0dfd"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/recent-dark.svg?v=855188bd" width="100%" alt="Recently Worked On"></picture>
 
 <!--RECENT_PROJECTS:start-->
+**[Iran 98](https://github.com/borhanrahimi/iran-98)** · TypeScript  
 **[Costco Game](https://github.com/borhanrahimi/Costco_Game)** · JavaScript  
-**[NetGuard](https://github.com/borhanrahimi/NetGuard)** · Python  
-**[Linkwell](https://github.com/borhanrahimi/linkwell)** · TypeScript
+**[Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio)** · TypeScript
 <!--RECENT_PROJECTS:end-->
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=af227b56"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=4b672a44"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=af227b56" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=738b2ea1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=af6ac62c"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=738b2ea1" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=2d58d964"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-light.svg?v=550d610c"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=2d58d964" height="165" alt="GitHub Stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=eec7790a"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-light.svg?v=ad2f2069"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/stats-dark.svg?v=eec7790a" height="165" alt="GitHub Stats"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=d23dffd2"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-light.svg?v=9bceddaa"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=d23dffd2" height="165" alt="Top Languages"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=d0fc8334"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-light.svg?v=86b37796"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/languages-dark.svg?v=d0fc8334" height="165" alt="Top Languages"></picture>
 
 </div>
 
@@ -110,11 +110,11 @@
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-🔀 Opened [PR #22](https://github.com/borhanrahimi/borhan-portfolio/pull/22) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>6h ago</sub>  
-🔀 Opened [PR #21](https://github.com/borhanrahimi/borhan-portfolio/pull/21) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>6h ago</sub>  
+⬆️ Pushed to [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>5h ago</sub>  
+🔀 Opened [PR #1](https://github.com/borhanrahimi/iran-98/pull/1) in [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>5h ago</sub>  
 ⬆️ Pushed to [Costco Game](https://github.com/borhanrahimi/Costco_Game) · <sub>1d ago</sub>  
-🔀 Opened [PR #2](https://github.com/borhanrahimi/Costco_Game/pull/2) in [Costco Game](https://github.com/borhanrahimi/Costco_Game) · <sub>1d ago</sub>  
-⬆️ Pushed to [Costco Game](https://github.com/borhanrahimi/Costco_Game) · <sub>3d ago</sub>
+⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>  
+🔀 Opened [PR #22](https://github.com/borhanrahimi/borhan-portfolio/pull/22) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1d ago</sub>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
