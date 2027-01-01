@@ -96,7 +96,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-light.svg?v=708467d8"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/sections/activity-dark.svg?v=1675cb0b" width="100%" alt="GitHub Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=7154f9bd"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=3264e567"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=7154f9bd" width="100%" alt="Contribution heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=283335b8"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-light.svg?v=48dabbbb"><img src="https://raw.githubusercontent.com/borhanrahimi/borhanrahimi/main/assets/heatmap-dark.svg?v=283335b8" width="100%" alt="Contribution heatmap"></picture>
 
 <div align="center">
 
@@ -110,8 +110,8 @@
 **Latest on GitHub**
 
 <!--RECENT_ACTIVITY:start-->
-⬆️ Pushed to [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>5d ago</sub>  
-🔀 Opened [PR #1](https://github.com/borhanrahimi/iran-98/pull/1) in [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>6d ago</sub>  
+⬆️ Pushed to [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>6d ago</sub>  
+🔀 Opened [PR #1](https://github.com/borhanrahimi/iran-98/pull/1) in [Iran 98](https://github.com/borhanrahimi/iran-98) · <sub>1w ago</sub>  
 ⬆️ Pushed to [Costco Game](https://github.com/borhanrahimi/Costco_Game) · <sub>1w ago</sub>  
 ⬆️ Pushed to [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1w ago</sub>  
 🔀 Opened [PR #22](https://github.com/borhanrahimi/borhan-portfolio/pull/22) in [Borhan Portfolio](https://github.com/borhanrahimi/borhan-portfolio) · <sub>1w ago</sub>
